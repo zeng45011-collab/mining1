@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>采矿工程期末复习资料总站</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, sans-serif;
+      background: linear-gradient(155deg, #f3f7f6 0%, #e8f1ee 50%, #f6f7f5 100%);
+      color: #18231f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 18px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 880px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 99px;
+      background: #e2f2ef;
+      color: #0f6b60;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.01em;
+    }
+    .sub {
+      margin: 0;
+      color: #52665e;
+      font-size: 14.5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      text-decoration: none;
+      color: inherit;
+      background: #ffffff;
+      border: 1px solid #d7e2dd;
+      border-radius: 16px;
+      padding: 24px 24px 22px;
+      box-shadow: 0 8px 24px rgba(15, 45, 38, 0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 5px;
+      background: var(--accent, #0f6b60);
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(15, 45, 38, 0.12);
+      border-color: var(--accent, #0f6b60);
+    }
+    .card-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent, #0f6b60);
+      margin-bottom: 8px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 21px;
+    }
+    .card p {
+      margin: 0 0 16px;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #4f615a;
+      flex: 1;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+    .pill {
+      font-size: 12px;
+      padding: 3px 9px;
+      border-radius: 99px;
+      background: #eff4f2;
+      color: #3b4f47;
+      font-weight: 600;
+    }
+    .cta {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent, #0f6b60);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid #e7eeeb;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 12.5px;
+      color: #6f827a;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="badge">采矿工程专业 · 期末复习总站</div>
+      <h1>选择你要复习的课程</h1>
+      <p class="sub">所有公式库与字体已内置托管，无需额外 CDN，电脑 / 手机浏览器直接打开</p>
+    </header>
+
+    <div class="grid">
+      <a class="card" href="./lt.html" style="--accent:#0f6b60;">
+        <div class="card-tag">胡建华 主编 · 全 9 章教材精讲</div>
+        <h2>露天开采工艺学</h2>
+        <p>逐章梳理全书核心概念、193 条教材原版公式（含默写自测）、64 道典型例题详解、61 道课后原题，以及跨章知识关联图谱与常见考法。</p>
+        <div class="pills">
+          <span class="pill">80 核心知识点</span>
+          <span class="pill">193 重点公式</span>
+          <span class="pill">64 典型例题</span>
+          <span class="pill">跨章图谱</span>
+        </div>
+        <div class="cta"><span>进入《露天开采工艺学》复习库</span><span>→</span></div>
+      </a>
+
+      <a class="card" href="./kj.html" style="--accent:#1d5fa7;">
+        <div class="card-tag">期末速成复习全书 &amp; 全真模拟</div>
+        <h2>矿业经济学</h2>
+        <p>包含考情总览与突击路线、核心考点速通手册、重点计算专题、高频题库及全真模拟试卷，支持一键显隐答案与导出 PDF。</p>
+        <div class="pills">
+          <span class="pill">核心考点速通</span>
+          <span class="pill">计算专题</span>
+          <span class="pill">全真题库</span>
+          <span class="pill">模拟试卷</span>
+        </div>
+        <div class="cta"><span>进入《矿业经济学》复习系统</span><span>→</span></div>
+      </a>
+    </div>
+
+    <div class="footer">进度与收藏自动保存在本地浏览器 · 祝期末顺利高分通过！</div>
+  </div>
+</body>
+</html>
